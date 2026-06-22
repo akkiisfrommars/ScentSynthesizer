@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithmic Odor Synthesizer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Algorithmic Odor Synthesizer</h1>
+        <p>Input text to generate abstract scent descriptions.</p>
+        
+        <div class="input-section">
+            <label for="user-input">Enter Text:</label>
+            <textarea id="user-input" rows="4" placeholder="e.g., A walk in a rainy forest after a summer storm..."></textarea>
+            
+            <label for="intensity-select">Scent Intensity:</label>
+            <select id="intensity-select">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+            </select>
+            
+            <button id="synthesize-button">Synthesize Scent</button>
+        </div>
+        
+        <div class="output-section">
+            <h2>Generated Scent:</h2>
+            <div id="scent-output">
+                <p>Your synthesized scent will appear here.</p>
+            </div>
+            <div id="full-scent-output" class="subtle">
+                <p></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
